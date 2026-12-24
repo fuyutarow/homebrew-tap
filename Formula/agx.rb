@@ -1,27 +1,27 @@
 class Agx < Formula
-  version "11.12.0"
+  version "11.12.1"
   desc "Agent task orchestration CLI"
   homepage "https://github.com/fuyutarow/agx"
 
   on_macos do
     on_arm do
-      url "https://github.com/fuyutarow/agx/releases/download/v11.12.0/agx-11.12.0-darwin-arm64.tar.gz"
-      sha256 "71714405fa448285661f2e2a0bbdf11edfb8be003c5f4fa0a455797373dc6682"
+      url "https://github.com/fuyutarow/agx/releases/download/v11.12.1/agx-11.12.1-darwin-arm64.tar.gz"
+      sha256 "dbf727b0026180add512cbfd72b16e4bc09b26d5221d9d3cd18c516e5204f10d"
     end
     on_intel do
-      url "https://github.com/fuyutarow/agx/releases/download/v11.12.0/agx-11.12.0-darwin-x64.tar.gz"
-      sha256 "3646b319e94399a0a3ffad4eb9f9a53e7887ed6e3997e0b7255330128de1bc79"
+      url "https://github.com/fuyutarow/agx/releases/download/v11.12.1/agx-11.12.1-darwin-x64.tar.gz"
+      sha256 "4b100143a7a9c668a8a2025cb98abe1a6fa38c61c7c3e6a179351b916b1d2ea1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fuyutarow/agx/releases/download/v11.12.0/agx-11.12.0-linux-arm64.tar.gz"
-      sha256 "5a716f97abef42d77a01e91ff0c1f2e739dec47b326038d91a73b8f4d6ac7522"
+      url "https://github.com/fuyutarow/agx/releases/download/v11.12.1/agx-11.12.1-linux-arm64.tar.gz"
+      sha256 "125c15cea19f39791fe106be3edaffacbf473659972c7b7e35043041ba964e27"
     end
     on_intel do
-      url "https://github.com/fuyutarow/agx/releases/download/v11.12.0/agx-11.12.0-linux-x64.tar.gz"
-      sha256 "fc6090db274f3160772430804510c4fe31d2026f94bdb8e1b31e15187edce43e"
+      url "https://github.com/fuyutarow/agx/releases/download/v11.12.1/agx-11.12.1-linux-x64.tar.gz"
+      sha256 "a90e079b0eab2898a0c36aa882761803385639daafae18677d73e51466b51a54"
     end
   end
 
