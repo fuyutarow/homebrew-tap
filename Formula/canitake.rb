@@ -1,28 +1,28 @@
 class Canitake < Formula
   desc "See whether you can take a name, at many places at once"
   homepage "https://canitake.dev"
-  version "0.202612.0"
+  version "0.202612.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-darwin-arm64.tar.gz"
-      sha256 "2dd02f88a287108aa40a2dfc4b0e0f673f0911b9bad9d72ff75625c98613acbb"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-darwin-arm64.tar.gz"
+      sha256 "52b124a70248cc4ff43ba3d3e49b3a386b6836ee1a7011bd74cfea52f10da59e"
     end
     on_intel do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-darwin-x64.tar.gz"
-      sha256 "a3ef18f8995e2dd80011926173a8ebc29625837ff26cda6c7141944ed00452ae"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-darwin-x64.tar.gz"
+      sha256 "168d9ff0c4af456fa93640945b9eeec71ebbfa2edcec737744471613b674d226"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-linux-arm64.tar.gz"
-      sha256 "687b1e72f15dc3480ddfe41d27ea8817f8b6afa8485358dad2972b70cd303df7"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-linux-arm64.tar.gz"
+      sha256 "0da58713779a593e4b2e6a43a1c3528d72671019bc01f715bf47c0bc5a371135"
     end
     on_intel do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-linux-x64.tar.gz"
-      sha256 "da9a7dca285a8e6626d1dcefff76baaa0b3356e29bf861adbf7899e6e5d0b2b2"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-linux-x64.tar.gz"
+      sha256 "7afb27ab1b650a45771a70b4899e45a7864913aa3d2e07b11c275120d24da864"
     end
   end
 
