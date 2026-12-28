@@ -1,28 +1,28 @@
 class Canitake < Formula
   desc "See whether you can take a name, at many places at once"
   homepage "https://canitake.dev"
-  version "0.2.0"
+  version "0.202612.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.2.0/canitake-0.2.0-darwin-arm64.tar.gz"
-      sha256 "b5c7476aad2f975ccd13baa2c4c9485b34863d67553b4df03ee7fb9f1e8f7fbd"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-darwin-arm64.tar.gz"
+      sha256 "2dd02f88a287108aa40a2dfc4b0e0f673f0911b9bad9d72ff75625c98613acbb"
     end
     on_intel do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.2.0/canitake-0.2.0-darwin-x64.tar.gz"
-      sha256 "f1c0323fbcef6275de3d6c4810f4974a246188cfd4e844de65bc5f610d79fe54"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-darwin-x64.tar.gz"
+      sha256 "a3ef18f8995e2dd80011926173a8ebc29625837ff26cda6c7141944ed00452ae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.2.0/canitake-0.2.0-linux-arm64.tar.gz"
-      sha256 "7ba53da04cdbb2d9f1a5b85b88e954d5d02e5d38711d517d7c282cf3fe817904"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-linux-arm64.tar.gz"
+      sha256 "687b1e72f15dc3480ddfe41d27ea8817f8b6afa8485358dad2972b70cd303df7"
     end
     on_intel do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.2.0/canitake-0.2.0-linux-x64.tar.gz"
-      sha256 "35201ba6f8ef2fbd189692cb91ec0175e32466370dae70e3664c01fa9893e81c"
+      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.0/canitake-0.202612.0-linux-x64.tar.gz"
+      sha256 "da9a7dca285a8e6626d1dcefff76baaa0b3356e29bf861adbf7899e6e5d0b2b2"
     end
   end
 
