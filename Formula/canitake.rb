@@ -1,34 +1,26 @@
 class Canitake < Formula
   desc "See whether you can take a name, at many places at once"
   homepage "https://canitake.dev"
-  version "0.202612.1"
+  url "https://registry.npmjs.org/canitake/-/canitake-0.202612.2.tgz"
+  sha256 "272b77beebf367ebb11c842ea002212a552d2dccead63137fabee3cc655891d6"
   license "MIT"
 
-  on_macos do
-    on_arm do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-darwin-arm64.tar.gz"
-      sha256 "52b124a70248cc4ff43ba3d3e49b3a386b6836ee1a7011bd74cfea52f10da59e"
-    end
-    on_intel do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-darwin-x64.tar.gz"
-      sha256 "168d9ff0c4af456fa93640945b9eeec71ebbfa2edcec737744471613b674d226"
-    end
-  end
-
-  on_linux do
-    on_arm do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-linux-arm64.tar.gz"
-      sha256 "0da58713779a593e4b2e6a43a1c3528d72671019bc01f715bf47c0bc5a371135"
-    end
-    on_intel do
-      url "https://github.com/fuyutarow/homebrew-tap/releases/download/canitake-0.202612.1/canitake-0.202612.1-linux-x64.tar.gz"
-      sha256 "7afb27ab1b650a45771a70b4899e45a7864913aa3d2e07b11c275120d24da864"
-    end
-  end
+  option "without-bun", "Run with the bun, or else the Node.js 22 or later, that you have"
+  depends_on "bun" => :recommended
 
   def install
-    bin.install "canitake"
+    libexec.install "canitake.js"
     prefix.install "THIRD-PARTY.txt"
+    bun = "bun"
+    bun = HOMEBREW_PREFIX/"opt/bun/bin/bun" if build.with? "bun"
+    # Without these options bun reads the .env and runs the bunfig.toml of the folder where somebody calls it.
+    (bin/"canitake").write <<~SH
+      #!/bin/sh
+      if command -v "#{bun}" >/dev/null; then
+        exec "#{bun}" --no-env-file --config=/dev/null "#{libexec}/canitake.js" "$@"
+      fi
+      exec node "#{libexec}/canitake.js" "$@"
+    SH
   end
 
   test do
