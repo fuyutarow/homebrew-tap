@@ -1,8 +1,8 @@
 class Canitake < Formula
   desc "See whether you can take a name, at many places at once"
   homepage "https://canitake.dev"
-  url "https://registry.npmjs.org/canitake/-/canitake-0.202612.2.tgz"
-  sha256 "272b77beebf367ebb11c842ea002212a552d2dccead63137fabee3cc655891d6"
+  url "https://registry.npmjs.org/canitake/-/canitake-0.202612.3.tgz"
+  sha256 "ee5ad350fde5e7af9bf2c438a62a2769ba2fe18e3a7333d347175a6793fb73c1"
   license "MIT"
 
   option "without-bun", "Run with the bun, or else the Node.js 22 or later, that you have"
